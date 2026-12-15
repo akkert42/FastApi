@@ -51,8 +51,8 @@ async def run_checks() -> None:
         print("\nПроверка связи пользователь -> задачи...")
         session_factory = get_session_factory()
         probe_user = User(
-            nickname=f"__dbcheck_{probe_tag}",
-            email=f"__dbcheck_{probe_tag}@example.invalid",
+            nickname=f"akkert42_{probe_tag}",
+            email=f"akkert42_{probe_tag}@example.invalid",
             hashed_password="not-a-login-password-hash",
             role=UserRole.USER,
         )
